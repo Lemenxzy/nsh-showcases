@@ -1,0 +1,17 @@
+{
+  "id": "nsh-fonts",
+  "name": "nsh-fonts",
+  "author": "AkaraChen",
+  "description": "An nshm: install with nsh add nsh-fonts. Cross-platform system font family enumeration for Native Shell in Rust and TSX: CoreText on macOS and iOS, DirectWrite on Windows, Fontconfig on Linux, and Android NDK ASystemFontIterator with an OpenType/TTC name table parser.",
+  "category": "library",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "source": "https://github.com/AkaraChen/nsh-fonts",
+  "website": null,
+  "publishedAt": "2026-12-06T00:00:00Z"
+}
