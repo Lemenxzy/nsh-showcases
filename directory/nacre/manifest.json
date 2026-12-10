@@ -1,6 +1,6 @@
 {
   "id": "nacre",
-  "name": "Nacre",
+  "name": "nacre",
   "author": "Lemenxzy",
   "description": "Native TSX components for Native Shell apps on desktop and touch: buttons, fields, filters, tables, overlays, chat and call widgets, with one semantic token set for light and dark and a theme generator.",
   "category": "component",
